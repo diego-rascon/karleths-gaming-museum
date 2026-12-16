@@ -6,7 +6,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy",
     releaseDate: "1992-04-27",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kirby%27s%20Dream%20Land%20%28USA%2C%20Europe%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/HEAD/Named_Boxarts/Kirby%27s%20Dream%20Land%20%28USA%2C%20Europe%29.png",
     genres: [
       "Plataformas",
       "Acción"
@@ -18,7 +18,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy",
     releaseDate: "1995-03-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kirby%27s%20Dream%20Land%202%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/HEAD/Named_Boxarts/Kirby%27s%20Dream%20Land%202%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
     genres: [
       "Plataformas",
       "Acción"
@@ -30,7 +30,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy",
     releaseDate: "1995-03-14",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Mario%27s%20Picross%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/HEAD/Named_Boxarts/Mario%27s%20Picross%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
     genres: [
       "Puzles"
     ],
@@ -41,7 +41,7 @@ export const games: Game[] = [
     publisher: "Data East",
     platform: "Game Boy",
     releaseDate: "1991-03-31",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/BurgerTime%20Deluxe%20%28World%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/HEAD/Named_Boxarts/BurgerTime%20Deluxe%20%28World%29.png",
     genres: [
       "Arcade",
       "Puzles",
@@ -54,7 +54,7 @@ export const games: Game[] = [
     publisher: "Asmik Ace Entertainment",
     platform: "Game Boy",
     releaseDate: "1990-06-01",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Catrap%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/HEAD/Named_Boxarts/Catrap%20%28USA%29.png",
     genres: [
       "Puzles",
       "Plataformas"
@@ -66,7 +66,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy",
     releaseDate: "1996-07-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Mole%20Mania%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/HEAD/Named_Boxarts/Mole%20Mania%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
     genres: [
       "Puzles",
       "Aventura"
@@ -78,7 +78,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Color",
     releaseDate: "1998-12-12",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Link%27s%20Awakening%20DX%20%28USA%2C%20Europe%29%20%28Rev%202%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/HEAD/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Link%27s%20Awakening%20DX%20%28USA%2C%20Europe%29%20%28Rev%202%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
     genres: [
       "Aventura",
       "Acción",
@@ -91,7 +91,7 @@ export const games: Game[] = [
     publisher: "Capcom",
     platform: "Game Boy Color",
     releaseDate: "2002-06-02",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Shantae%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/HEAD/Named_Boxarts/Shantae%20%28USA%29.png",
     genres: [
       "Plataformas",
       "Aventura",
@@ -104,7 +104,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Color",
     releaseDate: "1999-04-30",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Super%20Mario%20Bros.%20Deluxe%20%28Europe%29%20%28Rev%202%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/HEAD/Named_Boxarts/Super%20Mario%20Bros.%20Deluxe%20%28Europe%29%20%28Rev%202%29.png",
     genres: [
       "Plataformas"
     ],
@@ -115,7 +115,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Color",
     releaseDate: "1998-11-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Tetris%20DX%20%28World%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/HEAD/Named_Boxarts/Tetris%20DX%20%28World%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
     genres: [
       "Puzles"
     ],
@@ -126,7 +126,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "Game Boy Advance",
     releaseDate: "2005-11-08",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harry%20Potter%20and%20the%20Goblet%20of%20Fire%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Harry%20Potter%20and%20the%20Goblet%20of%20Fire%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
     genres: [
       "Aventura",
       "Acción",
@@ -139,7 +139,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "Game Boy Advance",
     releaseDate: "2007-06-25",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harry%20Potter%20and%20the%20Order%20of%20the%20Phoenix%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Harry%20Potter%20and%20the%20Order%20of%20the%20Phoenix%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
     genres: [
       "Aventura",
       "Acción",
@@ -152,7 +152,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2001-03-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Kurukuru%20Kururin%20%28Europe%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Kurukuru%20Kururin%20%28Europe%29.png",
     genres: [
       "Puzles",
       "Acción"
@@ -164,7 +164,7 @@ export const games: Game[] = [
     publisher: "Sega",
     platform: "Game Boy Advance",
     releaseDate: "2001-06-11",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/ChuChu%20Rocket%21%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/ChuChu%20Rocket%21%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%29.png",
     genres: [
       "Puzles",
       "Estrategia"
@@ -176,7 +176,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "Game Boy Advance",
     releaseDate: "2004-05-25",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
     genres: [
       "Aventura",
       "Acción",
@@ -189,7 +189,7 @@ export const games: Game[] = [
     publisher: "Natsume",
     platform: "Game Boy Advance",
     releaseDate: "2003-04-25",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harvest%20Moon%20-%20Friends%20of%20Mineral%20Town%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Harvest%20Moon%20-%20Friends%20of%20Mineral%20Town%20%28USA%29.png",
     genres: [
       "Simulación",
       "RPG"
@@ -201,7 +201,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2004-04-15",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Kirby%20_%20The%20Amazing%20Mirror%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Kirby%20_%20The%20Amazing%20Mirror%20%28USA%29.png",
     genres: [
       "Plataformas",
       "Aventura",
@@ -214,7 +214,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "Game Boy Advance",
     releaseDate: "2003-12-16",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Sims%2C%20The%20-%20Bustin%27%20Out%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29%20%28Rev%201%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Sims%2C%20The%20-%20Bustin%27%20Out%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29%20%28Rev%201%29.png",
     genres: [
       "Simulación",
       "Social"
@@ -238,7 +238,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2004-11-04",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20%28USA%29.png",
     genres: [
       "Aventura",
       "Acción",
@@ -251,7 +251,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2003-03-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/WarioWare%2C%20Inc.%20-%20Mega%20Microgame%24%21%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/WarioWare%2C%20Inc.%20-%20Mega%20Microgame%24%21%20%28USA%29.png",
     genres: [
       "Fiesta",
       "Arcade",
@@ -264,7 +264,7 @@ export const games: Game[] = [
     publisher: "Majesco Entertainment",
     platform: "Game Boy Advance",
     releaseDate: "2003-02-25",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Bookworm%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Bookworm%20%28USA%29.png",
     genres: [
       "Puzles",
       "Palabras"
@@ -276,7 +276,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2001-09-10",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Advance%20Wars%20%28USA%29%20%28Rev%201%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Advance%20Wars%20%28USA%29%20%28Rev%201%29.png",
     genres: [
       "Estrategia",
       "Estrategia por turnos"
@@ -288,7 +288,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "Game Boy Advance",
     releaseDate: "2005-10-25",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Sims%202%2C%20The%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Sims%202%2C%20The%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
     genres: [
       "Simulación",
       "Social"
@@ -300,7 +300,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "Game Boy Advance",
     releaseDate: "2004-11-09",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Urbz%2C%20The%20-%20Sims%20in%20the%20City%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Urbz%2C%20The%20-%20Sims%20in%20the%20City%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
     genres: [
       "Simulación",
       "Social"
@@ -312,7 +312,7 @@ export const games: Game[] = [
     publisher: "Sega",
     platform: "Game Boy Advance",
     releaseDate: "2002-11-20",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Monkey%20Ball%20Jr.%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Super%20Monkey%20Ball%20Jr.%20%28USA%29.png",
     genres: [
       "Puzles",
       "Plataformas",
@@ -325,7 +325,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2005-09-13",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/2%20Games%20in%20One%21%20-%20Dr.%20Mario%20%2B%20Puzzle%20League%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/2%20Games%20in%20One%21%20-%20Dr.%20Mario%20%2B%20Puzzle%20League%20%28USA%29.png",
     genres: [
       "Puzles"
     ],
@@ -336,7 +336,7 @@ export const games: Game[] = [
     publisher: "THQ",
     platform: "Game Boy Advance",
     releaseDate: "2006-10-10",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Avatar%20-%20The%20Last%20Airbender%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Avatar%20-%20The%20Last%20Airbender%20%28USA%29.png",
     genres: [
       "Acción",
       "Aventura"
@@ -348,7 +348,7 @@ export const games: Game[] = [
     publisher: "Activision",
     platform: "Game Boy Advance",
     releaseDate: "2001-04-27",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Bomberman%20Tournament%20%28USA%2C%20Europe%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Bomberman%20Tournament%20%28USA%2C%20Europe%29.png",
     genres: [
       "Acción",
       "Aventura",
@@ -361,7 +361,7 @@ export const games: Game[] = [
     publisher: "Mastiff",
     platform: "Game Boy Advance",
     releaseDate: "2006-04-06",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Dr.%20Sudoku%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Dr.%20Sudoku%20%28USA%29.png",
     genres: [
       "Puzles"
     ],
@@ -372,7 +372,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2002-05-31",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Hamtaro%20-%20Ham-Ham%20Heartbreak%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Hamtaro%20-%20Ham-Ham%20Heartbreak%20%28USA%29.png",
     genres: [
       "Aventura",
       "Infantil"
@@ -384,7 +384,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2001-07-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mario%20Kart%20-%20Super%20Circuit%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Mario%20Kart%20-%20Super%20Circuit%20%28USA%29.png",
     genres: [
       "Carreras",
       "Arcade"
@@ -396,7 +396,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2005-10-13",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Polarium%20Advance%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Polarium%20Advance%20%28USA%29.png",
     genres: [
       "Puzles"
     ],
@@ -407,7 +407,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2004-05-24",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mario%20vs.%20Donkey%20Kong%20%28USA%2C%20Australia%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Mario%20vs.%20Donkey%20Kong%20%28USA%2C%20Australia%29.png",
     genres: [
       "Puzles",
       "Plataformas"
@@ -419,7 +419,7 @@ export const games: Game[] = [
     publisher: "Sega",
     platform: "Game Boy Advance",
     releaseDate: "2001-10-18",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Puyo%20Pop%20%28USA%29%20%28En%2CJa%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Puyo%20Pop%20%28USA%29%20%28En%2CJa%29.png",
     genres: [
       "Puzles"
     ],
@@ -430,7 +430,7 @@ export const games: Game[] = [
     publisher: "Destination Software",
     platform: "Game Boy Advance",
     releaseDate: "2003-11-13",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/SimCity%202000%20%28USA%29%20%28Rev%201%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/SimCity%202000%20%28USA%29%20%28Rev%201%29.png",
     genres: [
       "Simulación",
       "Estrategia"
@@ -442,7 +442,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2001-06-11",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%20%28USA%2C%20Europe%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Super%20Mario%20Advance%20%28USA%2C%20Europe%29.png",
     genres: [
       "Plataformas"
     ],
@@ -453,7 +453,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2001-12-14",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20%28USA%2C%20Australia%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20%28USA%2C%20Australia%29.png",
     genres: [
       "Plataformas"
     ],
@@ -464,7 +464,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2002-09-20",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%203%20-%20Yoshi%27s%20Island%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Super%20Mario%20Advance%203%20-%20Yoshi%27s%20Island%20%28USA%29.png",
     genres: [
       "Plataformas"
     ],
@@ -475,7 +475,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Game Boy Advance",
     releaseDate: "2003-07-11",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20%28USA%2C%20Australia%29%20%28Rev%201%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/HEAD/Named_Boxarts/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20%28USA%2C%20Australia%29%20%28Rev%201%29.png",
     genres: [
       "Plataformas"
     ],
@@ -486,7 +486,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Super Nintendo",
     releaseDate: "1991-04-26",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/SimCity%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/HEAD/Named_Boxarts/SimCity%20%28USA%29.png",
     genres: [
       "Simulación",
       "Estrategia"
@@ -498,7 +498,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Super Nintendo",
     releaseDate: "1990-11-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Pilotwings%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/HEAD/Named_Boxarts/Pilotwings%20%28USA%29.png",
     genres: [
       "Simulación",
       "Deportes"
@@ -510,7 +510,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "Super Nintendo",
     releaseDate: "1994-09-21",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Kirby%27s%20Dream%20Course%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/HEAD/Named_Boxarts/Kirby%27s%20Dream%20Course%20%28USA%29.png",
     genres: [
       "Deportes",
       "Puzles"
@@ -522,7 +522,7 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "NES",
     releaseDate: "1985-01-22",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Balloon%20Fight%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/HEAD/Named_Boxarts/Balloon%20Fight%20%28USA%29.png",
     genres: [
       "Arcade",
       "Acción"
@@ -534,19 +534,19 @@ export const games: Game[] = [
     publisher: "Nintendo",
     platform: "NES",
     releaseDate: "1984-11-30",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Excitebike%20%28Japan%2C%20USA%29%20%28En%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/HEAD/Named_Boxarts/Excitebike%20%28Japan%2C%20USA%29%20%28En%29.png",
     genres: [
       "Carreras",
       "Arcade"
     ],
-    description: "Clásico del NES"
+    description: ""
   },
   {
     title: "Ice Climber",
     publisher: "Nintendo",
     platform: "NES",
     releaseDate: "1985-01-30",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Ice%20Climber%20(1985-10)(Nintendo)(US).png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/HEAD/Named_Boxarts/Ice%20Climber%20(1985-10)(Nintendo)(US).png",
     genres: [
       "Plataformas",
       "Arcade"
@@ -558,7 +558,7 @@ export const games: Game[] = [
     publisher: "Acclaim Entertainment",
     platform: "PlayStation",
     releaseDate: "1998-08-06",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Bust-A-Move%204%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Bust-A-Move%204%20%28USA%29.png",
     genres: [
       "Puzles",
       "Arcade"
@@ -570,7 +570,7 @@ export const games: Game[] = [
     publisher: "Sony Computer Entertainment",
     platform: "PlayStation",
     releaseDate: "1996-09-09",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Crash%20Bandicoot%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Crash%20Bandicoot%20%28USA%29.png",
     genres: [
       "Plataformas",
       "Acción"
@@ -582,7 +582,7 @@ export const games: Game[] = [
     publisher: "Sony Computer Entertainment",
     platform: "PlayStation",
     releaseDate: "1999-09-30",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/CTR%20-%20Crash%20Team%20Racing%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/CTR%20-%20Crash%20Team%20Racing%20%28USA%29.png",
     genres: [
       "Carreras",
       "Arcade"
@@ -594,7 +594,7 @@ export const games: Game[] = [
     publisher: "Activision",
     platform: "PlayStation",
     releaseDate: "1999-11-16",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Disney-Pixar%20Toy%20Story%202%20-%20Buzz%20Lightyear%20to%20the%20Rescue%21%20%28USA%29%20%28Rev%201%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Disney-Pixar%20Toy%20Story%202%20-%20Buzz%20Lightyear%20to%20the%20Rescue%21%20%28USA%29%20%28Rev%201%29.png",
     genres: [
       "Plataformas",
       "Acción",
@@ -607,7 +607,7 @@ export const games: Game[] = [
     publisher: "Sony Computer Entertainment",
     platform: "PlayStation",
     releaseDate: "1998-07-10",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Roll%20Away%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Roll%20Away%20%28USA%29.png",
     genres: [
       "Puzles",
       "Aventura"
@@ -619,7 +619,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "PlayStation",
     releaseDate: "2001-11-15",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Harry%20Potter%20and%20the%20Sorcerer%27s%20Stone%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Harry%20Potter%20and%20the%20Sorcerer%27s%20Stone%20%28USA%29%20%28En%2CFr%2CEs%29.png",
     genres: [
       "Aventura",
       "Acción"
@@ -631,7 +631,7 @@ export const games: Game[] = [
     publisher: "Sony Computer Entertainment",
     platform: "PlayStation",
     releaseDate: "1996-12-06",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/PaRappa%20the%20Rapper%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/PaRappa%20the%20Rapper%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
     genres: [
       "Ritmo",
       "Musical"
@@ -643,7 +643,7 @@ export const games: Game[] = [
     publisher: "Konami",
     platform: "PlayStation",
     releaseDate: "1999-01-31",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Silent%20Hill%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Silent%20Hill%20%28USA%29.png",
     genres: [
       "Survival horror",
       "Aventura",
@@ -656,7 +656,7 @@ export const games: Game[] = [
     publisher: "Activision",
     platform: "PlayStation",
     releaseDate: "2000-08-31",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Spider-Man%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Spider-Man%20%28USA%29.png",
     genres: [
       "Acción",
       "Aventura"
@@ -668,7 +668,7 @@ export const games: Game[] = [
     publisher: "Sony Computer Entertainment",
     platform: "PlayStation",
     releaseDate: "1998-09-09",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Spyro%20the%20Dragon%20%28USA%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Spyro%20the%20Dragon%20%28USA%29.png",
     genres: [
       "Plataformas",
       "Aventura"
@@ -680,7 +680,7 @@ export const games: Game[] = [
     publisher: "Eidos Interactive",
     platform: "PlayStation",
     releaseDate: "1996-11-14",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tomb%20Raider%20%28USA%29%20%28Rev%206%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Tomb%20Raider%20%28USA%29.png",
     genres: [
       "Aventura",
       "Acción",
@@ -693,7 +693,7 @@ export const games: Game[] = [
     publisher: "Konami",
     platform: "PlayStation",
     releaseDate: "1998-09-03",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Metal%20Gear%20Solid%20%28USA%29%20%28Disc%201%29%20%28Rev%201%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Metal%20Gear%20Solid%20%28USA%29.png",
     genres: [
       "Acción",
       "Sigilo",
@@ -706,7 +706,7 @@ export const games: Game[] = [
     publisher: "Electronic Arts",
     platform: "PlayStation",
     releaseDate: "2002-11-15",
-    coverArtUrl: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20%28USA%2C%20Canada%29%20%28En%2CFr%2CEs%29.png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/HEAD/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20%28USA%29%20%28En%2CFr%2CEs%29.png",
     genres: [
       "Aventura",
       "Acción"
@@ -716,13 +716,25 @@ export const games: Game[] = [
   {
     title: "Scooby-Doo Mystery",
     publisher: "Acclaim Entertainment",
-    platform: "SNES",
+    platform: "Super Nintendo",
     releaseDate: "1995-11-01",
-    coverArtUrl: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Scooby-Doo%20Mystery%20(USA).png",
+    coverArtUrl: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/HEAD/Named_Boxarts/Scooby-Doo%20Mystery%20(USA).png",
     genres: [
-        "Plataformas",
-        "Aventura"
+      "Plataformas",
+      "Aventura"
     ],
-    description: "Intenté lograr un balance entre recomendaciones mías, clásicos, juegos que ya sé que te gustan, juegos que tal vez te gusten y juegos basados en cosas que te gustan. Lamentablemente, estos últimos usualmente son juegos terribles e intenté "
+    description: ""
+  },
+  {
+    title: "Currito",
+    publisher: "drascon",
+    platform: "PICO-8",
+    releaseDate: "2026-05-23",
+    coverArtUrl: "https://raw.githubusercontent.com/diego-rascon/pico-8-games/main/currito.p8.png",
+    genres: [
+      "Arcade",
+      "Acción"
+    ],
+    description: ""
   }
 ]
