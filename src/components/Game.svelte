@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { formatDate } from '../lib/utils';
 	import type { Game } from '../types/game';
 	import Slide from './Slide.svelte';
 
@@ -23,7 +24,7 @@
 	</div>
 	<h2 class="font-press-start-2p text-primary text-3xl mb-1">{title}</h2>
 	<div class="font-pixelify-sans text-text mb-1">
-		<span>{releaseDate} • {publisher}</span>
+		<span>{formatDate(releaseDate)} • {publisher}</span>
 	</div>
 	<div class="font-pixelify-sans mb-4 flex gap-2">
 		{#each genres as genre (genre)}
