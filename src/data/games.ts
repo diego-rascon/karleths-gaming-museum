@@ -600,7 +600,7 @@ export const games: Game[] = [
       "Acción",
       "Aventura"
     ],
-    description: ""
+    description: "Este"
   },
   {
     title: "Roll Away",
@@ -735,6 +735,6 @@ export const games: Game[] = [
       "Arcade",
       "Acción"
     ],
-    description: ""
+    description: "Un juego pequeño y frustrante que hice en Pico-8 con la Curri como protagonista."
   }
 ]
