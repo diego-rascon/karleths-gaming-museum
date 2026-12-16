@@ -41,7 +41,6 @@
 			<span class="bg-secondary px-2 py-1 font-press-start-2p text-xs text-background">
 				{games[index - 1].releaseDate.slice(0, 4)}
 			</span>
-			<div class="h-6 w-3 bg-secondary"></div>
 		</div>
 	</nav>
 {/if}

@@ -13,3 +13,12 @@
     --font-press-start-2p: "Press Start 2P", sans-serif;
     --font-pixelify-sans: "Pixelify Sans", sans-serif;
 }
+
+* {
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+	display: none;
+}
