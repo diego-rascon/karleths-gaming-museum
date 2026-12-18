@@ -11,7 +11,7 @@ export const games: Game[] = [
       "Plataformas",
       "Acción"
     ],
-    description: ""
+    description: "El primer juego de Kirby! Son muy tranquilos, lindos y casuales."
   },
   {
     title: "Kirby's Dream Land 2",
@@ -23,7 +23,7 @@ export const games: Game[] = [
       "Plataformas",
       "Acción"
     ],
-    description: ""
+    description: "Por si te gustó el primer Kirby, este es más de lo mismo."
   },
   {
     title: "Mario's Picross",
@@ -34,7 +34,7 @@ export const games: Game[] = [
     genres: [
       "Puzles"
     ],
-    description: ""
+    description: "De mis juegos favoritos, todavía ni lo termino de tantos niveles que hay, gracias por introducirme a él."
   },
   {
     title: "BurgerTime Deluxe",
@@ -47,7 +47,7 @@ export const games: Game[] = [
       "Puzles",
       "Acción"
     ],
-    description: ""
+    description: "Juego arcade que te recomiendo mucho para jugar casualmente, es muy adictivo."
   },
   {
     title: "Catrap",
@@ -59,7 +59,7 @@ export const games: Game[] = [
       "Puzles",
       "Plataformas"
     ],
-    description: ""
+    description: "Un juego clásico de Game Boy de puzles del que he escuchado cosas muy buenas."
   },
   {
     title: "Mole Mania",
@@ -71,7 +71,7 @@ export const games: Game[] = [
       "Puzles",
       "Aventura"
     ],
-    description: ""
+    description: "Diseñado por Miyamoto, el creador de Mario, este es de los mejores juegos del Game Boy."
   },
   {
     title: "The Legend of Zelda: Link's Awakening DX",
@@ -84,7 +84,7 @@ export const games: Game[] = [
       "Acción",
       "RPG"
     ],
-    description: ""
+    description: "Hace poco lo pasé yo y te lo spoilié, está muy divertido y es un buen zelda para jugar casualmente."
   },
   {
     title: "Shantae",
@@ -108,7 +108,7 @@ export const games: Game[] = [
     genres: [
       "Plataformas"
     ],
-    description: ""
+    description: "El primer juego de Mario porteado en Game Boy Color con algunas mejoras. Aquí encontrarás todos los clásicosde Mario 2D."
   },
   {
     title: "Tetris DX",
@@ -119,7 +119,7 @@ export const games: Game[] = [
     genres: [
       "Puzles"
     ],
-    description: ""
+    description: "Una versión de tetris más lenta, tradicional y tranquila."
   },
   {
     title: "Harry Potter and the Goblet of Fire",
@@ -194,7 +194,7 @@ export const games: Game[] = [
       "Simulación",
       "RPG"
     ],
-    description: ""
+    description: "Stardew Valley se basó de esta franquicia. Aquí creas tu vida relajante en una granja."
   },
   {
     title: "Kirby & The Amazing Mirror",
@@ -207,7 +207,7 @@ export const games: Game[] = [
       "Aventura",
       "Acción"
     ],
-    description: ""
+    description: "Más Kirby pero con mejores sprites."
   },
   {
     title: "The Sims: Bustin' Out",
@@ -231,7 +231,7 @@ export const games: Game[] = [
       "Puzles",
       "Homebrew"
     ],
-    description: ""
+    description: "Probablemente de las mejores versiones de Tetris que existen, aunque sea un juego de la comunidad."
   },
   {
     title: "The Legend of Zelda: The Minish Cap",
@@ -244,7 +244,7 @@ export const games: Game[] = [
       "Acción",
       "RPG"
     ],
-    description: ""
+    description: "Otro Zelda, más moderno y con sprites muy bellos."
   },
   {
     title: "WarioWare, Inc.: Mega Microgame$!",
@@ -257,7 +257,7 @@ export const games: Game[] = [
       "Arcade",
       "Puzles"
     ],
-    description: ""
+    description: "El que te streamié hace poco, una colección masiva de mini-juegos perfectos para jugar por unos minutos."
   },
   {
     title: "Bookworm",
@@ -269,7 +269,7 @@ export const games: Game[] = [
       "Puzles",
       "Palabras"
     ],
-    description: ""
+    description: "El juego relajante de palabras que jugamos una vez juntos en galerías."
   },
   {
     title: "Advance Wars",
@@ -354,7 +354,7 @@ export const games: Game[] = [
       "Aventura",
       "Arcade"
     ],
-    description: ""
+    description: "Ya vi lo buena que eres en Bomberman, espero que humilles a muchos NPCs en este juego."
   },
   {
     title: "Dr. Sudoku",
@@ -377,7 +377,7 @@ export const games: Game[] = [
       "Aventura",
       "Infantil"
     ],
-    description: ""
+    description: "Un juego de aventura muy cute lleno de hamsters que tal vez te guste."
   },
   {
     title: "Mario Kart: Super Circuit",
@@ -389,7 +389,7 @@ export const games: Game[] = [
       "Carreras",
       "Arcade"
     ],
-    description: ""
+    description: "Probablemente el mejor Mario Kart para este dispositivo."
   },
   {
     title: "Polarium Advance",
@@ -503,7 +503,7 @@ export const games: Game[] = [
       "Simulación",
       "Deportes"
     ],
-    description: ""
+    description: "Un juego sorprendentemente relajante sobre deportes aeros, como caer en paracaídas y volar aviones."
   },
   {
     title: "Kirby's Dream Course",
@@ -515,7 +515,7 @@ export const games: Game[] = [
       "Deportes",
       "Puzles"
     ],
-    description: ""
+    description: "Un juego que siempre he querido jugar contigo, golf con Kirbys e items."
   },
   {
     title: "Balloon Fight",
@@ -527,7 +527,7 @@ export const games: Game[] = [
       "Arcade",
       "Acción"
     ],
-    description: ""
+    description: "Un clásico de Nintendo que se puede jugar de forma casual."
   },
   {
     title: "Excitebike",
@@ -575,7 +575,7 @@ export const games: Game[] = [
       "Plataformas",
       "Acción"
     ],
-    description: ""
+    description: "Sé que te gustan los juegos de PlayStation, quise ponerte clásicos que tal vez te llamen la atención."
   },
   {
     title: "CTR: Crash Team Racing",
@@ -587,7 +587,7 @@ export const games: Game[] = [
       "Carreras",
       "Arcade"
     ],
-    description: ""
+    description: "Sé que jugabas la versión de PS2, pero este también es muy divertido."
   },
   {
     title: "Toy Story 2: Buzz Lightyear to the Rescue!",
@@ -600,7 +600,7 @@ export const games: Game[] = [
       "Acción",
       "Aventura"
     ],
-    description: "Este"
+    description: "Este es de los mejores juegos de Toy Story, juegas como Buzz Lightyear, exploras la casaor de Andy, caes con estilo, etc. Lo jugué un poco y se ve muy bueno."
   },
   {
     title: "Roll Away",
@@ -636,7 +636,7 @@ export const games: Game[] = [
       "Ritmo",
       "Musical"
     ],
-    description: ""
+    description: "Un juego de ritmo muy carismático, se siente como una caricatura vieja para niños."
   },
   {
     title: "Silent Hill",
